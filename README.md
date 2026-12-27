@@ -1,5 +1,7 @@
 # ai_conscience
 
+[![Licence: CC BY-NC 4.0](https://img.shields.io/badge/Licence-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+
 Research code for two related ideas:
 
 - **A conscience engine for AI agents.** Five software layers that let an agent hold norms, judge its own conduct against them, remember violations, and change what it does next time.
@@ -52,3 +54,9 @@ The conscience engine implements the functional account of conscience in:
 - The code shows that some safeguards can be built. It does not show artificial conscience, certified trustworthiness or any measured reduction in real-world errors.
 
 The full list is in [`citd/README.md`](citd/README.md#known-limitations).
+
+## Licence
+
+Free for individuals. Commercial use is prohibited.
+
+This work is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0). You may copy, share and adapt it for non-commercial purposes if you give credit. See [LICENSE](LICENSE).
